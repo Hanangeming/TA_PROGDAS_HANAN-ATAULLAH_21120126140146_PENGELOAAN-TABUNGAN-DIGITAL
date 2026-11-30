@@ -1,0 +1,35 @@
+{
+  "saldo": 300000,
+  "sembunyi_saldo": false,
+  "impian": [
+    {
+      "nama": "Sepatu Lari",
+      "target": 1200000,
+      "tipe": "mingguan",
+      "foto": "",
+      "tanggal_target": "2099-01-01",
+      "tanggal_dibuat": "2026-11-30",
+      "tanggal_tercapai": "",
+      "terkumpul": 200000,
+      "riwayat": [
+        {
+          "waktu": "2026-11-30 23:14",
+          "nominal": 300000,
+          "jenis": "tabung"
+        },
+        {
+          "waktu": "2026-11-30 23:14",
+          "nominal": 100000,
+          "jenis": "tarik"
+        }
+      ]
+    }
+  ],
+  "riwayat_topup": [
+    {
+      "waktu": "2026-11-30 23:14",
+      "metode": "GoPay",
+      "nominal": 500000
+    }
+  ]
+}

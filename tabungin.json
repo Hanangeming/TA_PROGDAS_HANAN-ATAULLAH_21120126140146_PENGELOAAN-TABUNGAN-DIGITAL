@@ -1,0 +1,42 @@
+{
+  "saldo": 100900000,
+  "sembunyi_saldo": false,
+  "impian": [],
+  "riwayat_topup": [
+    {
+      "waktu": "2026-11-30 21:53",
+      "metode": "OVO",
+      "nominal": 100000
+    },
+    {
+      "waktu": "2026-11-30 21:53",
+      "metode": "OVO",
+      "nominal": 100000
+    },
+    {
+      "waktu": "2026-11-30 21:55",
+      "metode": "OVO",
+      "nominal": 100000
+    },
+    {
+      "waktu": "2026-11-30 21:55",
+      "metode": "QRIS",
+      "nominal": 50000
+    },
+    {
+      "waktu": "2026-11-30 22:00",
+      "metode": "OVO",
+      "nominal": 100000000
+    },
+    {
+      "waktu": "2026-11-30 23:33",
+      "metode": "OVO",
+      "nominal": 50000
+    },
+    {
+      "waktu": "2026-11-30 23:51",
+      "metode": "BRI",
+      "nominal": 500000
+    }
+  ]
+}
